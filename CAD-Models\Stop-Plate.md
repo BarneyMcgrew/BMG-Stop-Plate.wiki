@@ -1,1 +1,0 @@
-Stop Plate CAD Model
