@@ -5,6 +5,7 @@ To make the completion of a BMG Stop Plate easier to accomplish. We have provide
 The controller comprises of a main board unit housing an Arduino Nano, buttons and an OLED screen. This unit also houses the main power supply for the entire system.
 
 ### The Board Schematics
+![](https://cdn.aisler.net/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGpjVkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--9b999f5f143bf0a513422dd3edd3661e77970d95/preview_top.png)
 The latest iteration of the board can be ordered from [Aisler here](https://aisler.net/bionicmunky/production/wired-controller-e45f4e2c-92b9-4482-9440-234ea6e3eaef).
 
 ### - RJ45 Sparkfun 8-Pin PTH Connector
