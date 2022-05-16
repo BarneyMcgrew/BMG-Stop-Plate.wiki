@@ -1,1 +1,0 @@
-This page contains all information regarding the setup and configuration of the PIEZO Sensor board.
