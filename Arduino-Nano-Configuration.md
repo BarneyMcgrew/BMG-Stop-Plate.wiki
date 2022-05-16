@@ -1,1 +1,0 @@
-This page will contain any information needed regarding the Arduino Nano
