@@ -1,7 +1,6 @@
-# BMG Stop Plate Parts List
 To make the completion of a BMG Stop Plate easier to accomplish. We have provided a list of all the required electronic components for this project. We will do our best to maintain and ensure that the parts listed are available, please let us know if any part is difficult to acquire and hence needs an alternative.
 
-## The Controller Parts List
+# The Controller Parts List
 The controller comprises of a main board unit housing an Arduino Nano, buttons and an OLED screen. This unit also houses the main power supply for the entire system.
 
 ### The Board Schematics
@@ -77,7 +76,7 @@ A set of cable connectors for devices not already connected to the PCB board.
 
 [Order it here!](https://www.amazon.co.uk/Gasea-JST-XHP-Connector-Housing-Adapter/dp/B07MD7GD6T/ref=sr_1_9?keywords=jst%2Bconnectors%2B2%2Bpin&qid=1651325606&sprefix=jst%2Caps%2C66&sr=8-9&th=1)
 
-## The Stop Plate 
+# The Stop Plate 
 The stop plate comprises of a main board, an addressable LED, sensor and of course, the steel plate. We do recommend following the required specifications, including the given dimensions for the stop plate. Changes to these specifications could cause varied results in sensor readings.
 
 ### The Board Schematics
