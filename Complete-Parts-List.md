@@ -7,14 +7,15 @@ The controller comprises of a main board unit housing an Arduino Nano, buttons a
 The latest iteration of the board can be ordered from [Aisler here](https://aisler.net/bionicmunky/production/wired-controller-e45f4e2c-92b9-4482-9440-234ea6e3eaef).
 
 ### - RJ45 Sparkfun 8-Pin PTH Connector
-https://proto-pic.co.uk/wp-content/uploads/2016/05/PPPRT-00643_RJ45_PTH_Connector_01.jpg
-
+![](https://proto-pic.co.uk/wp-content/uploads/2016/05/PPPRT-00643_RJ45_PTH_Connector_01.jpg)
 
 This connector is used as the transmission port from the controller to the stop plate. 
 
 [Order it here!](https://proto-pic.co.uk/product/sparkfun-prt-00643-rj45-8-pin-connector/)
 
 ### - OLED Display Module 12864 128 x 64 Pixel LCD Yellow Blue I2C Board
+![](https://m.media-amazon.com/images/I/61jwGkDnvgL._SX522_.jpg)
+
 > Pins must be in order of vcc, gnd, scl, sda
 
 This OLED is used as the main display for the controller. It is possible to get alternatives however the main unit is designed with this display in mind.
@@ -27,6 +28,8 @@ These switches are used for the front panel of the controller, providing a simpl
 [Order it here!](https://uk.farnell.com/omron/b3f1052/switch-projected-6x6x7-3-150gf/dp/1960942?gclid=Cj0KCQjwvLOTBhCJARIsACVldV1GzrgB0EHBB5_QqftJduh6oATWEfBkX9Z_LVQGwQuIM-ntg3ePpA0aAtvNEALw_wcB&mckv=siRoRw7tn_dc%7Cpcrid%7C378055958372%7Ckword%7Cb3f-1052%7Cmatch%7Cp%7Cplid%7C%7Cslid%7C%7Cproduct%7C%7Cpgrid%7C5283605768%7Cptaid%7Caud-140011313829:kwd-315397146865%7C&CMP=KNC-GUK-GEN-SKU-MDC-Test787)
 
 ### - OMRON Side Actuated Switches B3F-3100
+![](https://uk.farnell.com/productimages/standard/en_GB/1960942-40.jpg)
+
 These switches are used for the side panel of the controller, providing a simple tactile response for user interaction.
 
 [Order it here!](https://uk.farnell.com/omron/b3f-3100/switch-spno-0-05a-24v-pcb-0-98n/dp/959704?ost=b3f-3100)
