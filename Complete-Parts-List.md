@@ -7,6 +7,9 @@ The controller comprises of a main board unit housing an Arduino Nano, buttons a
 The latest iteration of the board can be ordered from [Aisler here](https://aisler.net/bionicmunky/production/wired-controller-e45f4e2c-92b9-4482-9440-234ea6e3eaef).
 
 ### - RJ45 Sparkfun 8-Pin PTH Connector
+https://proto-pic.co.uk/wp-content/uploads/2016/05/PPPRT-00643_RJ45_PTH_Connector_01.jpg
+
+
 This connector is used as the transmission port from the controller to the stop plate. 
 
 [Order it here!](https://proto-pic.co.uk/product/sparkfun-prt-00643-rj45-8-pin-connector/)
