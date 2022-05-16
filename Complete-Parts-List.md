@@ -110,12 +110,12 @@ To protect the addressable LED whilst allowing for the light to show through, ac
 
 [Order it here!](https://www.amazon.co.uk/gp/product/B07DCHNDGT/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
 
-### 27mm Piezo Transducer Sensor
+### - 27mm Piezo Transducer Sensor
 The sensor used to record hits on the stop plate. These are somewhat fragile sensors until they are properly installed in the stop plate. Alternatives could be used however results of sensor readings may vary.
 
 [Order it here!](https://www.amazon.co.uk/Element-Pickup-Transducer-Acoustic-Ukulele/dp/B087P25FRC/ref=dp_prsubs_1?pd_rd_i=B087P25FRC&psc=1)
 
-### The Steel Stop Plate Housing
+### - The Steel Stop Plate Housing
 The schematics are available here, be aware that although you can redesign the size and shape, you must maintain the specifications as described in the installation guide.
 
 [Go to schematics!](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/CAD-Models#stop-plate-model)
