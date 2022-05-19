@@ -14,18 +14,18 @@
 
 `Place buttons into front case`
 
-Place arduino nano (flashed with our firmware) into the headers on the board
+`Place arduino nano (flashed with our firmware) into the headers on the board`
 
-Place board into front case
+`Place board into front case`
 
-Attach 9v battery
+`Attach 9v battery`
 
-Bolt back case to front case
+`Bolt back case to front case`
 
-Eat more cheesecake
+`Eat more cheesecake`
 
-Turn on
+`Turn on`
 
-If it works, drink another beer.
+`If it works, drink another beer.`
 
-Done
+`Done`
