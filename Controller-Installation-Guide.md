@@ -1,6 +1,10 @@
 Before beginning with the installation of the main controller, we need to ensure all the parts required have been ordered. You will require a basic electronics screwdriver kit and a soldering kit to perform most of the installation of both the controller and the stop plate unit.
 
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-42-scaled.jpg)
+
 Whilst you are waiting for these parts to be delivered, you have the opportunity to print the front and back controller plates (including the buttons). We recommend printing with a 0.4mm nozzle using PETG filament. We also recommend printing with an infill percentage of 25, and print to 3 wall lines at the very least. When printing the buttons, it is possible to change the filament mid print to colour in the text (you may also use software to do so if you have a multi nozzle printer). Ensure the buttons can be placed in the face plate with ease and do not fall out the front.
+
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-44-scaled.jpg)
 
 For the two screw placements, we recommend using M3 brass inserts (alongside appropriate length screws). One way we have installed the brass inserts is to melt them into the printed face plate by heating them up and pressing them in with a soldering iron.
 
