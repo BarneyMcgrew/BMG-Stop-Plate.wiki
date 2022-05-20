@@ -4,8 +4,6 @@
 ####     - [Controller CAD Models](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/Controller-CAD-Models)
 ####     - [Controller Parts List](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/Controller-Parts-List)
 
-***
-
 ## Stop Plate
 
 ### [Stop Plate Installation Guide](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/Stop-Plate-Installation-Guide)
