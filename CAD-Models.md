@@ -18,6 +18,7 @@ Here you will find more information on the CAD models used in this project. We a
 ![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/Stop-Button.jpg)
 
 ## [Stop Plate Housing Model](https://cad.onshape.com/documents/c5e77716ce49d3df01bef06e/w/cd0a4c4b4dcbb5b131b02298/e/511b9f689c1eb343d19dad4a?fbclid=IwAR0eiokbsirgJKYtFW4kMIkhbxKL28ushJ-hNjQwJPVHGsCk1l8OcTqfQuk&renderMode=0&uiState=6287e2c20b619658eaf22305)
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/Stop-Plate-Housing-Model.jpg)
 
 ## [Stop Plate Model](https://cad.onshape.com/documents/a382753d7e38d30a7a84cd98/w/6f65ecabe92e532627277416/e/041bf33442f1ef5f836e0c04?fbclid=IwAR2tuXIzKn297eIw2zpQt7hBzEADj-6g6yatqFcjI5SNL6jg5mJ3_jBw89o)
 ![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/Stop-Plate-Model.jpg)
