@@ -1,6 +1,3 @@
-
-***
-
 ## Main Controller
 
 ### [Controller Installation Guide](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/Controller-Installation-Guide)
