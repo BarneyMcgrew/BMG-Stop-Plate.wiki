@@ -1,39 +1,36 @@
-Order all part from bom (bill of materials)
+Before beginning with the installation of the stop plate, we need to ensure all the parts required have been ordered. You will require a basic electronics screwdriver kit and a soldering kit to perform most of the installation of both the controller and the stop plate unit. We also recommend the main controller to be assembled prior to the assembly of the stop plate. This is to assist with testing the stop plate after installation.
 
-Order or fabricate the front and back steel plates (recommend 3mm thick stainless steel)
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-78-scaled.jpg)
 
-Order or 3d print the following part required for the stop plate housing (recommend 0.4 nozzle, petg filament, infil to 25%, 3 walls/perimeters)
+Whilst you are waiting for these parts to be delivered, you have the opportunity to print the main housing. We recommend printing with a 0.4mm nozzle using PETG filament. We also recommend printing with an infill percentage of 25, and print to 3 wall lines at the very least. The stop plate and the back plate must be fabricated in 3mm stainless steel as described on the CAD Models page.
 
-Use soldering Iron to place threaded brass inserts into the holes front and back of housing.
+https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-79-scaled.jpg
 
-Solder the relevant parts to the stop plate board
+For the eight screw placements on both sides of the housing, we recommend using M3 brass inserts (alongside appropriate length screws). One way we have installed the brass inserts is to melt them into the printed face plate by heating them up and pressing them in with a soldering iron.
 
-RJ45 port
+https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-91-scaled.jpg
 
-1M ohm resistor
+The PCB board will need to have all the parts soldered properly in place. Make sure you solder the electronics on the side of the PCB illustrated in the images provided as a reference. Make sure that soldered parts do not bridge or create new connections on the board.
 
-3 pin JST male port for addressable LED
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-85-scaled.jpg)
 
-2 port JST male port for piezo sensor
+To install the Piezo sensor, mix 2 part epoxy (alternatively use hot glue) and pour a small amount in the sensor receptacle. Place the 27mm Piezo sensor in the receptacle and pour the rest of the epoxy over the top, ensuring the top of the sensor and the wire solder joints are completely covered for durability. Once the epoxy has set, the sensor wires need to be trimmed to approximately 50mm with the ends stripped and crimped with a 2 pin JST female connector.
 
-Mix 2 part epoxy, pour a little in the sensor receptacle, then place the 27mm Piezo sensor in the receptacle and pour epoxy over the top ensuring the top of the sensor and the wire solder joints are completely covered to ensure durability.
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-80-scaled.jpg)
 
-Once the epoxy has gone off (5-10mins) trim the piezo wires to approx 50mm and then strip ends and crimp a 2 pin JST female connector to the ends.
+To install the addressable LED, trim the LED wires to approximately 50 mm with the ends stripped and crimped with a 3 pin JST female connector. We recommend using epoxy to secure the LED in place with the hole. Make sure you still have space for the acrylic disk at the front of the housing when placing the LED.
 
-Trim LED wires to approx 50-70mm, strip ends and crimp 3 pin female JST connector to the ends.
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-83-scaled.jpg)
 
-Epoxy or hot glue the LED into the hole (optional) 
+Place the circuit board into the shown receptacle on the housing and connect the JST connectors from the sensor and the LED accordingly. Place the acrylic disk in the receptacle on the front side of the main housing and start screwing in the main stop plate to the front. Screw in the back plate to the other side of the housing. 
 
-Place the circuit board into the receptacle and connect JST connectors. 
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-86-scaled.jpg)
 
-Place acrylic disc in receptacle on front of housing
+You should be able to mount the stop plate to any format of mounting you choose. To test the stop plate unit, you will need to connect it to the main controller unit. After the controller starts the timer, the stop plate should change LED colours as the sensor detects a hit. The controller should also be recording par times for each hit detected.
 
-Bolt front plate to front of housing
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-93-scaled.jpg)
 
-Bolt rear plate to rear of housing
+Now that you have finished the stop plate unit, enjoy some cheesecake, drink some beer and pat yourself on the back for a job well done!
 
-Eat cheese cake
+![](https://www.barney-mcgrew.com/wp-content/uploads/2022/05/BMG-Stop-Plate-94-scaled.jpg)
 
-Drink 1x beer
-
-done
