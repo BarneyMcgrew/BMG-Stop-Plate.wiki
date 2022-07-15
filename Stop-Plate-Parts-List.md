@@ -2,7 +2,7 @@
 The stop plate comprises of a main board, an addressable LED, sensor and of course, the steel plate. We do recommend following the required specifications, including the given dimensions for the stop plate. Changes to these specifications could cause varied results in sensor readings.
 
 ### The Board Schematics
-The latest iteration of the board can be ordered from [Aisler here](https://aisler.net/p/CHMKOTIC).
+The latest iteration of the board can be ordered from [Aisler here](https://aisler.net/p/HYRVJDSG).
 
 ### - RJ45 Sparkfun 8-Pin PTH Connector
 ![](https://proto-pic.co.uk/wp-content/uploads/2016/05/PPPRT-00643_RJ45_PTH_Connector_01.jpg)
