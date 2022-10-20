@@ -4,4 +4,4 @@
 
 2. Controller registers a phantom hit right after the start signal
 - this is potentially an issue with the quality of the signal being passed through the RJ45 connectors and the cable. The system is analog and hence can be effected by a spike of electrical interference from the controller.
-- it is possible to tune the controller's sensitivity to fix the phantom hits from occuring.
+- it is possible to tune the controller's sensitivity to fix the phantom hits from occurring.
