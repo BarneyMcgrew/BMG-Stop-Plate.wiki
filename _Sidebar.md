@@ -1,4 +1,5 @@
 ### [Homepage](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki)
+### [Troubleshooting](https://github.com/BarneyMcgrew/BMG-Stop-Plate/wiki/Troubleshooting)
 
 ## Main Controller
 
